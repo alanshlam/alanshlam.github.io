@@ -1,0 +1,117 @@
+
+   <!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>The Inverted Sky</title>
+ <style>
+    /* Hide the default Google Translate banner/dropdown */
+    .goog-te-banner-frame, #google_translate_element {
+      display: none !important;
+    }
+    body {
+      top: 0px !important;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Toggle Button -->
+<button onclick="document.body.classList.toggle('dark-mode')" style="cursor:pointer; padding: 0.5rem 1rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--code-bg); color: var(--text-color);">
+  🌙 Toggle Light/Dark
+</button>
+
+<!-- Language Switch Buttons -->
+<button onclick="translateTo('zh-TW')">繁體中文 (Traditional Chinese)</button>
+<button onclick="translateTo('en')">English</button>
+
+<h1>Chapter 1: Acquaintance</h1>
+
+<p>A thousand years from now, the world had forgotten peace. For a decade, nations bled under the iron fist of perpetual war, their conflicts fueled by the insatiable hunger for resources and the toxic pride of global dominance. In this broken world, Sean, a young man forged in poverty, was on the cusp of graduating from the air force academy. His final test was not in the cockpit of a fighter jet, but on the ground, as a mentor leading a group of junior students on a field training exercise.</p>
+
+<p>Their return home was a descent into chaos. An unexpected Meridian Federation offensive had swallowed the land, turning their path into a war zone. Now, they were rats in a maze of rubble, hiding in the shell of a shattered building in the Blue Lake district, the enemy's pursuit a constant, looming threat.</p>
+
+<p>Ruby, a diplomat from the Meridian Federation, was also a prisoner of this sudden violence. Born to wealth and privilege, she was on her way home from a diplomatic mission aimed at forging fragile alliances. An armed, professional escort team was her shield, but in the maelstrom of the offensive, the shield had broken. Separated from her protectors, she stumbled into the same ruined building where Sean and his students were hiding.</p>
+
+<p>The sight that greeted her was a tableau of fear and defiance: a young officer and a handful of cadets, their uniforms marking them as the enemy.</p>
+
+<p>Outside, the shouts of her escort team echoed through the ruins, drawing closer. Sean heard them too. He was outmanned, outgunned, and trapped. He looked at the diplomat, his mind racing. He made a choice.</p>
+
+<p>"You can turn me in," he said, his voice steady despite the tremor in his hands. "But let them go. They're just kids, not soldiers yet."</p>
+
+<p>Sean and Ruby locked eyes, a silent battle of wills raging in the space between them. He saw a flicker of something in her gaze – not hatred, but a weary sorrow. She, in turn, saw not a monster, but a young man prepared to sacrifice everything for the lives of others. The tension was a physical thing, a heavy weight in the dust-filled air.</p>
+
+<p>As the footsteps of her team grew louder, just outside their hiding place, a sigh escaped Ruby's lips. "Tell your students to find another career," she said, her voice barely a whisper. "This meaningless war isn't worth the price of their lives."</p>
+
+<p>She turned and walked away, melting back into the shadows from which she had emerged. A moment later, Sean heard her voice, clear and strong, calling out to her team, leading them away from the building.</p>
+
+<p>In the silence that followed, Sean let out a breath he didn't realize he'd been holding. He didn't know her name, but he knew he owed her his life, and the lives of his students. In the depths of his heart, a silent "thank you" was offered to the enemy who had shown him mercy. With a newfound resolve, he gathered his students, and together, they navigated the treacherous path back to their own lines, the memory of the mysterious diplomat burned into his mind.</p>
+
+<!--h4>Scene from this Chapter:</h4>
+<p><a href="https://youtu.be/qvrpQagyDc0" target=_blank ><img src="https://github.com/alanshlam/Novel/raw/main/book1/image/ch1-lcover.png" width="400"></a></p-->
+
+<p><img src="https://github.com/alanshlam/Novel/raw/main/book1/image/ch1-lcover.png" width="800"></p>
+<p>
+<a href="https://youtu.be/qvrpQagyDc0" target=_blank > Chapter 1 Theme Song 🎵  </a>
+</p>
+<p><iframe 
+  style="width: 800px; height: 450px;" 
+  src="https://www.youtube.com/embed/qvrpQagyDc0" 
+  frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+  allowfullscreen>
+</iframe>
+</p>
+
+            
+<!--p><a href="https://youtube.com/shorts/jxhw0d7C8PU"><img src="https://github.com/alanshlam/Novel/raw/main/book1/image/chapter1.jpg" width="300"></a></p-->
+<h4>Scene from this Chapter:</h4>
+<p><strong><em>Tell your students to find another career, this meaningless war isn't worth the price of their lives!</em></strong> <!--a href="https://youtube.com/shorts/jxhw0d7C8PU">sample vidoe</a--></p>
+<p><iframe 
+  style="width: 450px; height: 800px;" 
+  src="https://www.youtube.com/embed/jxhw0d7C8PU" 
+  frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+  allowfullscreen>
+</iframe>
+</p>
+
+<!--p>
+<a href="https://youtu.be/qvrpQagyDc0" target=_blank > Chapter 1 Theme Song 🎵  </a>
+</p-->
+
+<hr />
+
+  <hr>
+<center><a href=index.html>Home</a>|<a href=ch02.html> Next Chapter </a></center>
+<p>
+
+
+  <!-- Google Translate Element -->
+  <div id="google_translate_element"></div>
+
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement(
+        { pageLanguage: 'en', includedLanguages: 'zh-TW,en' },
+        'google_translate_element'
+      );
+    }
+
+    function translateTo(langCode) {
+      const select = document.querySelector('.goog-te-combo');
+      if (select) {
+        select.value = langCode;
+        select.dispatchEvent(new Event('change'));
+      }
+    }
+  </script>
+  <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>
