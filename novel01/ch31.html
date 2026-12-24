@@ -15,6 +15,29 @@
     body {
       top: 0px !important;
     }
+           .chat-log {
+            background: #2d3436;
+            color: #dfe6e9;
+            padding: 20px;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.95em;
+            line-height: 1.5;
+            margin: 20px 0;
+        }
+        .chat-log .ruby {
+            color: #ff7675;
+            font-weight: bold;
+        }
+        .chat-log .sean {
+            color: #74b9ff;
+            font-weight: bold;
+        }
+        .system-msg {
+            color: #00b894;
+            font-weight: bold;
+        }
+
   </style>
 </head>
 
@@ -141,16 +164,18 @@
         meteorology portal, initiating the steganographic handshake.</p>
         <p>Within seconds, the barometric pressure charts melted away, replaced by
         the green, secure text of the Weather Forum.</p>
-        <p>RUBY: <em>You're stepping straight out of the firing line into a furnace,
+        <div class="chat-log">
+
+        <p><span class="ruby">[RUBY]:</span> <em>You're stepping straight out of the firing line into a furnace,
         Sean.</em></p>
-        <p>SEAN: <em>I know the risks. But Prescott's offer gets my team out of the
+        <span class="sean">[SEAN]:</span> <em>I know the risks. But Prescott's offer gets my team out of the
         Capital's crosshairs. Callahan smothered the Vanguard files, but
         Prescott wants us completely off the board. Ostmark is our exile.</em></p>
-        <p>RUBY: <em>Then you need to know what you're walking into. I just pulled the
+        <p><span class="ruby">[RUBY]:</span> <em>Then you need to know what you're walking into. I just pulled the
         classified State Department dossiers on the Eastern Provinces.</em></p>
         <p>A data-stream populated Sean's screen---historical casualty reports,
         news archives from four years ago, and military intelligence overlays.</p>
-        <p>RUBY: <em>Four years ago, three eastern provinces of Erden were carved away
+        <p><span class="ruby">[RUBY]:</span> <em>Four years ago, three eastern provinces of Erden were carved away
         under the guise of a 'popular referendum.' Combine infiltrators and
         intelligence assets orchestrated the entire campaign, exploiting local
         panic over brutal raids from Sironan warlords. The Combine promised
@@ -158,32 +183,33 @@
         tampered with the voting telemetry and bought off local officials.
         Erden's central government has never recognized the annexation. To them,
         it is stolen land.</em></p>
-        <p>SEAN: <em>And Garrick made it ten times worse.</em></p>
-        <p>RUBY: <em>Garrick was a hammer who treated every grievance like a nail.
+        <span class="sean">[SEAN]:</span> <em>And Garrick made it ten times worse.</em></p>
+        <p><span class="ruby">[RUBY]:</span> <em>Garrick was a hammer who treated every grievance like a nail.
         When the citizens took to the streets in peaceful strikes and
         non-cooperation movements demanding a reversal of the referendum,
         Garrick declared martial law. The bloodshed at the Althea Plaza four
         years ago cemented the hatred. The peaceful protesters became the
         Resistance. Now, every government building in the sector carries a
         target.</em></p>
-        <p>SEAN: <em>A two-front nightmare. Sironan warlords raiding from the north,
+        <span class="sean">[SEAN]:</span> <em>A two-front nightmare. Sironan warlords raiding from the north,
         an active urban insurgency from within, and a population that views the
         Combine uniform as an occupying force.</em></p>
-        <p>RUBY: <em>The scale of East Erden is ten times what you faced at Hopewell,
+        <p><span class="ruby">[RUBY]:</span> <em>The scale of East Erden is ten times what you faced at Hopewell,
         Sean. The hatred is deeper, and the Resistance takes no prisoners. They
         won't care that you're a reformer. To them, you're just another
         Combine Governor sent to keep them in chains.</em></p>
-        <p>SEAN: <em>Then I'll have to prove otherwise. I need to establish a dialogue
+        <span class="sean">[SEAN]:</span> <em>Then I'll have to prove otherwise. I need to establish a dialogue
         with Erden's central leadership---see where the new administration
         stands and if there's any room for diplomatic de-escalation.</em></p>
-        <p>RUBY: <em>I'll monitor the Federation's border intelligence and feed you
+        <p><span class="ruby">[RUBY]:</span> <em>I'll monitor the Federation's border intelligence and feed you
         every scrap of telemetry I pull from the Ministry. Just... stay alive,
         Sean.</em></p>
-        <p>SEAN: <em>As always. Take care of yourself in Cygnus, Ruby.</em></p>
-        <p>RUBY: <em>Always.</em></p>
-        <p>The basement vault beneath the decommissioned PCBI headquarters was
+        <span class="sean">[SEAN]:</span> <em>As always. Take care of yourself in Cygnus, Ruby.</em></p>
+        <p><span class="ruby">[RUBY]:</span> <em>Always.</em></p>
+         <p class="system-msg">The basement vault beneath the decommissioned PCBI headquarters was
         silent. The holo-projectors were dark, the server racks stripped of
         their classified drives.</p>
+        </div>
         <p>Sean stood before his core team. Leo, Brand, Victoria, and Elena stood
         in a loose semicircle, their shadows long against the cold concrete
         walls.</p>
