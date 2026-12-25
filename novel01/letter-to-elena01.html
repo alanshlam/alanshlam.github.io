@@ -21,23 +21,16 @@
 <body>
 
 <!-- Toggle Button -->
-<button onclick="document.body.classList.toggle('dark-mode')" style="cursor:pointer; padding: 0.5rem 1rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--code-bg); color: var(--text-color);">
+<button onclick="document.body.classList.toggle('dark-mode')" style="cursor:pointer; padding: 0.5rem 1rem; border-radius: 6px; border: 1px solid var(--border-co
+lor); background: var(--code-bg); color: var(--text-color);">
   🌙 Toggle Light/Dark
 </button>
 
+<!-- Language Switch Buttons -->
+<button onclick="translateTo('zh-TW')">繁體中文 (Traditional Chinese)</button>
+<button onclick="translateTo('en')">English</button>
 
- <style>
-    /* Hide the default Google Translate banner/dropdown */
-    .goog-te-banner-frame, #google_translate_element {
-      display: none !important;
-    }
-    body {
-      top: 0px !important;
-    }
-  </style>
-</head>
 
-<body>
 
 <h1 id="a-letter-to-elena-shadows-dispersed">A Letter to Elena: Shadows Dispersed</h1>
 <p><strong>To:</strong> Dr. Elena Vance<br />
